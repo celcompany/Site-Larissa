@@ -311,9 +311,9 @@ export const SERVICE_PAGES: ServiceContent[] = [
     waKey: "maquiagem",
     breadcrumb: "Maquiagem",
     meta: {
-      title: "Maquiagem a Domicílio em São Paulo e Grande SP",
+      title: "Maquiagem e Maquiadora a Domicílio em SP",
       description:
-        "Maquiagem a domicílio em São Paulo e Grande SP para noivas, madrinhas, formandas e eventos, com maquiadoras parceiras de alto padrão. Cabelo e maquiagem no mesmo local e horário.",
+        "Procura maquiadora a domicílio em São Paulo e Grande SP? Maquiagem feita por maquiadoras parceiras, junto com o penteado da Larissa Mendes, no mesmo local e horário.",
     },
     schema: {
       name: "Maquiagem a Domicílio",
@@ -331,10 +331,10 @@ export const SERVICE_PAGES: ServiceContent[] = [
     },
     intro: {
       eyebrow: "Beleza completa",
-      title: ["Uma produção", "sem estresse"],
+      title: ["Maquiadora a domicílio,", "sem estresse"],
       paragraphs: [
         "Coordenar cabeleireira e maquiadora separadamente, em horários e lugares diferentes, é exatamente o tipo de preocupação que você não precisa ter no dia do evento.",
-        "Por isso, o penteado da Larissa é complementado pelo trabalho de maquiadoras parceiras de alto padrão, que atendem você e suas convidadas no mesmo local e dentro do mesmo cronograma.",
+        "Por isso, em vez de procurar uma maquiadora a domicílio por conta própria, você conta com maquiadoras parceiras de alto padrão, que trabalham junto com o penteado da Larissa e atendem você e suas convidadas no mesmo local e dentro do mesmo cronograma.",
         "O resultado é uma produção harmônica, em que cabelo e maquiagem são pensados juntos para o seu estilo e para a ocasião.",
       ],
       photo: PHOTOS.foto3,
